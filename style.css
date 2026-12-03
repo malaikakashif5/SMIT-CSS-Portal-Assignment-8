@@ -1,0 +1,258 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: sans-serif;
+  text-decoration: none;
+}
+/* ////////TOP BAR START/////////// */
+.top-bar {
+  background-color: #f8b864;
+  height: 50px;
+}
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1600px;
+  height: 100%;
+  margin: auto;
+  align-items: center;
+  color: #ffffff;
+  font-size: 15px;
+}
+.top-content {
+  display: flex;
+  cursor: pointer;
+  margin-left: 80px;
+  gap: 30px;
+}
+.top-content p {
+  gap: 8px;
+  display: flex;
+  align-items: center;
+}
+.top-icons {
+  cursor: pointer;
+  margin-right: 80px;
+  gap: 20px;
+  display: flex;
+}
+
+/* ////////TOP BAR END//////////// */
+/* ////////////////HEADER START///////////// */
+header {
+  position: sticky;
+  top: 0;
+  background-color: #ffffff;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1600px;
+  height: 85px;
+  margin: auto;
+  padding: 0 80px;
+}
+.logo img {
+  cursor: pointer;
+}
+.right-align {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+nav {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+nav a {
+  color: black;
+  font-weight: 600;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #f8b864;
+}
+
+.header-btn button {
+  background-color: #f8b864;
+  color: #ffffff;
+  border: none;
+  padding: 15px 26px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+}
+.header-btn button:hover {
+  background-color: #e09f4a;
+}
+.dropdown {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 85px;
+}
+.drop-down {
+  display: none;
+  position: absolute;
+  top: 85px;
+  left: 0;
+  background-color: #ffffff;
+  min-width: 210px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  z-index: 999;
+}
+
+.drop-down a {
+  display: block;
+  padding: 13px 20px;
+  color: black;
+  font-size: 14px;
+  font-weight: 500;
+  border-bottom: 1px solid #f2f2f2;
+  transition: all;
+}
+
+.drop-down a:last-child {
+  border-bottom: none;
+}
+
+.drop-down a:hover {
+  color: #f8b864;
+  background-color: #ffffff;
+}
+
+.dropdown:hover .drop-down {
+  display: block;
+}
+@media(max-width:1040px){
+  header .header-btn button{
+    display: none;
+  }
+}
+@media (max-width:990px){
+  
+}
+/* //////////////HEADER END/////////////// */
+/* ///////HOME SECTION START/////////  */
+#home {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.3)), url("./assest/images/slider-1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 100vh;
+}
+.home-sec {
+  max-width: 1600px;
+  margin: auto;
+  height: 100%;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.home-sec span {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.home-sec h1 {
+  font-size: 55px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.home-sec p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #f1f1f1;
+}
+.para2 {
+  margin-bottom: 30px;
+}
+.home-sec .header-btn {
+  display: flex;
+  gap: 15px;
+}
+/* Heading  Letter by Letter aygi */
+.home-sec h1 {
+
+  /* initialy hide */
+  overflow: hidden;
+  /* text aik hi line me hoga line braek nhi hony dega */
+  white-space: nowrap;
+  /* start me width 0 hogi */
+  width: 0;
+  animation: typing 4s steps(22) 0.5s forwards;
+}
+
+/* Span Paragraphs and Buttons  line by line ayngy */
+.home-sec span,
+.home-sec p,
+.para2,
+.home-sec .header-btn {
+  /* start me ye sb transparent hide rhyngy */
+  opacity: 0;
+  animation: show 0.8s ease forwards;
+}
+
+.home-sec span {
+  animation-delay: 0.1s;
+}
+.home-sec p {
+  animation-delay: 3.1s;
+}
+.para2 {
+  animation-delay: 3.6s;
+}
+.home-sec .header-btn {
+  animation-delay: 4.1s;
+}
+
+@keyframes typing {
+  to {
+    /* width 0  sy increase ho kr 100% hojaigi */
+    width: 100%;
+  }
+}
+
+@keyframes show {
+  to {
+    /* opacity 0 sy 1 hoajigi show hony lgyga text */
+    opacity: 1;
+  }
+}
+
+/* ///////HOME SECTION END/////////  */
+/* ////////////BACK TO TOP BUTTON START //////////// */
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 45px;
+  height: 45px;
+  background-color: #f8b864;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-size: 16px;
+  z-index: 999;
+}
+/* //////////BACK TO TOP BUTTON END///////////////  */
+
