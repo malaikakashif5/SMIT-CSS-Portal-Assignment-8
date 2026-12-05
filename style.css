@@ -1050,3 +1050,73 @@ nav a:hover {
 }
 
 /* //////////////////VOLUNTER SECTION END///////////// */
+/* //////////////COUNTER SECTION START////////////////////// */
+.count-sec {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)),
+    url("./assest/images/mission.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 100px 0;
+  color: #ffffff;
+}
+
+.counter-box {
+  max-width: 1600px;
+  margin: auto;
+  padding: 0 140px;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.counter-card {
+  flex: 1;
+  text-align: center;
+}
+
+.counter-card i {
+  font-size: 32px;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.counter-card h3 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #f8b864;
+  margin-bottom: 10px;
+}
+
+.counter-card p {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+@media (max-width: 1000px) {
+  .counter-box {
+    padding: 0 30px;
+  }
+/* flexgrow flexshrink flexbasis values */
+
+  .counter-card {
+    flex: 1 1 45%;
+  }
+}
+
+@media (max-width: 768px) {
+  .counter-sec {
+    padding: 60px 0;
+  }
+
+  .counter-box {
+    padding: 0 20px;
+  }
+/* flexgrow flexshrink flexbasis values */
+  .counter-card {
+    flex: 1 1 100%;
+  }
+}
+
+/* //////////////COUNTER SECTION END////////////////////// */
