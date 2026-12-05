@@ -448,7 +448,6 @@ nav a:hover {
 .cause-card {
   flex: 1;
   background-color: #ffffff;
-  border: 1px dashed #dddddd;
 }
 
 .cause-img {
@@ -461,6 +460,10 @@ nav a:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: 0.3s ease;
+}
+.cause-img img:hover{
+filter: brightness(1.2);
 }
 .donate-tag {
   position: absolute;
@@ -477,6 +480,8 @@ nav a:hover {
 .cause-content {
   padding: 35px 25px 25px 25px;  
   background-color: #ffffff; 
+  border: 2px dashed #dddddd;
+
 }
 
 .cause-content h3 {
@@ -545,8 +550,6 @@ nav a:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-
-  
   animation: movecircle 1.8s ease-out forwards;
 }
 
@@ -572,3 +575,136 @@ flex-direction: column;
 }
 }
 /* //////// CAUSES SECTION END /////////// */
+/* //////HISTORY SECTION START//////// */
+.history {
+  padding: 80px 0;
+  background-color: #ffffff;
+}
+
+.history-box {
+  max-width: 1600px;
+  margin: auto;
+  padding: 0 80px;
+}
+
+.history-cards {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.profile {
+  flex: 1;
+  border: 2px dashed #dddddd;
+  padding: 40px 25px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.profile-img img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.profile-content h3 {
+  font-size: 22px;
+  color: #222222;
+  margin-bottom: 5px;
+}
+
+.profile-content span {
+  display: block;
+  font-size: 13px;
+  color: #666666;
+  margin-bottom: 18px;
+}
+
+.profile-content p {
+  font-size: 16px;
+  color: #666666;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.profile-content img {
+  width: 110px;
+  height: auto;
+}
+
+.history-card {
+  flex: 1;
+}
+
+.history-img {
+  height: 220px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.history-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.3s ease;
+}
+.history-img img:hover{
+  filter: brightness(1.2);
+}
+.history-content h3 {
+  font-size: 24px;
+  color: #222222;
+  margin-bottom: 12px;
+}
+
+.history-content p {
+  font-size: 16px;
+  color: #666666;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.history-content button {
+  background-color: #f8b864;
+  color: #ffffff;
+  border: none;
+  padding: 12px 25px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.history-content button:hover {
+  background-color: #e5a34e;
+}
+
+@media (max-width: 1000px) {
+  .history-box {
+    padding: 0 30px;
+  }
+/* flexgrow flexshrink flexbasis values  */
+  .profile,
+  .history-card {
+    flex: 1 1 45%;
+  }
+}
+
+@media (max-width: 768px) {
+  .history {
+    padding: 50px 0;
+  }
+
+  .history-box {
+    padding: 0 20px;
+  }
+
+  .profile,
+  .history-card {
+    flex: 1 1 100%;
+  }
+}
+
+/* ///////////HISTORY SECTION END//////////// */
