@@ -851,3 +851,202 @@ nav a:hover {
   }
 }
 /* /////////////VIDEO SECTION END//////////////////// */
+/* //////////////////VOLUNTER SECTION START///////////// */
+.volunter-sec {
+  background-color: #f4f4f4;
+  padding: 90px 0;
+  position: relative;
+  overflow: hidden;
+}
+/* background orange circle */
+.volunter-sec::before {
+  content: "";
+  position: absolute;
+  top: -120px;
+  left: -120px;
+  width: 380px;
+  height: 380px;
+  background-color: rgba(248, 184, 100, 0.22);
+  border-radius: 50%;
+}
+/* background orange circle */
+.volunter-sec::after {
+  content: "";
+  position: absolute;
+  bottom: -140px;
+  right: -100px;
+  width: 420px;
+  height: 420px;
+  background-color: rgba(248, 184, 100, 0.22);
+  border-radius: 50%;
+}
+
+.sec-volunter {
+  max-width: 1600px;
+  margin: auto;
+  padding: 0 80px;
+  position: relative;
+  z-index: 2;
+}
+
+.volunter-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.volunter-heading h2 {
+  font-size: 36px;
+  color: #222222;
+}
+
+.volunter-heading p {
+  font-size: 15px;
+  color: #666666;
+  line-height: 1.6;
+}
+
+.volunter-box {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.volunter-imgs {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.volunter-card {
+  /* 2 img pair */
+  flex: 1 1 calc(50% - 10px);
+  height: 240px;
+  position: relative;
+  overflow: hidden;
+}
+
+.volunter-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.volunter {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 25px 15px 15px 15px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.78));
+  color: #ffffff;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.volunter-card:hover .volunter {
+  opacity: 1;
+}
+
+.volunter h4 {
+  font-size: 18px;
+  color: #f8b864;
+  margin-bottom: 3px;
+}
+
+.volunter span {
+  font-size: 13px;
+  color: #ffffff;
+}
+
+.volunter-content {
+  flex: 1;
+}
+
+.volunter-content h3 {
+  font-size: 26px;
+  color: #222222;
+  margin-bottom: 10px;
+}
+
+.volunter-content h4 {
+  font-size: 18px;
+  color: #222222;
+  line-height: 1.4;
+  margin-bottom: 16px;
+}
+
+.volunter-content p {
+  font-size: 14px;
+  color: #666666;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.volunter-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 28px;
+}
+
+.volunter-list li {
+  font-size: 14px;
+  color: #555555;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.volunter-list i {
+  color: #f8b864;
+  font-size: 14px;
+}
+
+.volunter-btn {
+  display: inline-block;
+  background-color: #f8b864;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 13px 28px;
+  border-radius: 3px;
+}
+
+.volunter-btn:hover {
+  background-color: #e5a34e;
+}
+
+@media (max-width: 1000px) {
+  .sec-volunter {
+    padding: 0 30px;
+  }
+
+  .volunter-box {
+    flex-direction: column;
+  }
+
+  .volunter-imgs,
+  .volunter-content {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .volunter-sec {
+    padding: 50px 0;
+  }
+
+  .sec-volunter {
+    padding: 0 20px;
+  }
+/* flexgrow flexshrink flexbasis values */
+  .volunter-card {
+    flex: 1 1 100%;
+    height: 280px;
+  }
+}
+
+/* //////////////////VOLUNTER SECTION END///////////// */
